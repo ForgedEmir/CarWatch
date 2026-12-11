@@ -1,8 +1,12 @@
+![CarWatch](.github/assets/banner.png)
+
+# CarWatch
+
+Tracks Belgian used-car listings on three marketplaces, scores matching deals, and sends alerts via Telegram.
+
+![Language Python](https://img.shields.io/badge/Language-Python-334155?style=flat-square) [![License MIT](https://img.shields.io/badge/License-MIT-64748b?style=flat-square)](LICENSE) ![Status Personal project](https://img.shields.io/badge/Status-Personal%20project-1e40af?style=flat-square)
+
 <div align="center">
-
-![CarWatch](assets/hero.png)
-
-# CarWatch 🚗
 
 ### Real-time Belgian used car alert system
 
